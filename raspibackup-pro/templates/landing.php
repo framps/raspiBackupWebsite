@@ -317,7 +317,7 @@ add_action(
 					</div>
 				<?php endforeach; ?>
 			</div>
-			<p class="rbp-hw__note"><?php echo rbp_icon( 'help', 16 ); // phpcs:ignore ?> <span><?php echo str_replace( '--unsupportedEnvironment', '<code>--unsupportedEnvironment</code>', esc_html( $c['hardware_note'] ) ); // phpcs:ignore ?></span></p>
+			<p class="rbp-hw__note"><?php echo rbp_icon( 'help', 16 ); // phpcs:ignore ?> <span><?php echo str_replace( '--unsupportedEnvironment', '<code>--unsupportedEnvironment</code>', $kses( $c['hardware_note'] ) ); // phpcs:ignore ?></span></p>
 		</div>
 	</section>
 

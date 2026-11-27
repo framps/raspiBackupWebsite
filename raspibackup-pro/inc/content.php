@@ -176,7 +176,7 @@ function rbp_content( $lang ) {
 				array( 'Raspberry Pi 1 · 2 · Zero', 'SD Karte · Hybrid USB Boot' ),
 				array( 'Compute Module 4 · 5', 'SD Karte · eMMC · USB Boot · NVMe' ),
 			),
-			'hardware_note'    => 'Andere Boards wie Banana Pi, Odroid oder Beagle Board funktionieren eventuell mit der Option --unsupportedEnvironment – unterstützt wird aber nur Raspberry Pi Hardware.',
+			'hardware_note'    => 'Andere Boards wie Banana Pi, Odroid oder Beagle Board funktionieren eventuell mit der Option --unsupportedEnvironment – unterstützt wird aber nur Raspberry Pi Hardware. Wer trotzdem ein nicht unterstütztes System nutzt und auf Probleme stößt, sollte ein ' . $lnk( $gh . '/issues', 'Issue auf GitHub' ) . ' eröffnen: Lässt sich raspiBackup mit einer einfachen Anpassung auch dort zum Laufen bringen, wird sie umgesetzt.',
 			'compat'           => array(
 				array(
 					'title' => 'Alle Bootmodi',
@@ -369,7 +369,7 @@ function rbp_content( $lang ) {
 			array( 'Raspberry Pi 1 · 2 · Zero', 'SD card · hybrid USB boot' ),
 			array( 'Compute Module 4 · 5', 'SD card · eMMC · USB boot · NVMe' ),
 		),
-		'hardware_note'    => 'Other boards such as Banana Pi, Odroid or Beagle Board may work with the option --unsupportedEnvironment – but only Raspberry Pi hardware is supported.',
+		'hardware_note'    => 'Other boards such as Banana Pi, Odroid or Beagle Board may work with the option --unsupportedEnvironment – but only Raspberry Pi hardware is supported. If you use an unsupported system anyway and run into problems, please open an ' . $lnk( $gh . '/issues', 'issue on GitHub' ) . ': if a simple change to raspiBackup makes it work there too, it will be made.',
 		'compat'           => array(
 			array(
 				'title' => 'All boot modes',
