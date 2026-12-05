@@ -270,6 +270,15 @@ add_action(
 				<h2><?php echo esc_html( $c['demo_title'] ); ?></h2>
 				<p><?php echo esc_html( $c['demo_lead'] ); ?></p>
 			</header>
+			<div class="rbp-langs">
+				<h3 class="rbp-langs__title"><?php echo rbp_icon( 'globe', 20 ); // phpcs:ignore ?> <?php echo esc_html( $c['lang_title'] ); ?></h3>
+				<ul class="rbp-langs__list">
+					<?php foreach ( $c['lang_list'] as $code => $name ) : ?>
+						<li><b><?php echo esc_html( $code ); ?></b> <?php echo esc_html( $name ); ?></li>
+					<?php endforeach; ?>
+				</ul>
+				<p class="rbp-langs__note"><?php echo esc_html( $c['lang_note'] ); ?></p>
+			</div>
 			<div class="rbp-demo<?php echo $yt_id ? ' rbp-demo--two' : ''; ?>">
 				<div class="rbp-window rbp-window--lg">
 					<div class="rbp-window__bar" aria-hidden="true"><i></i><i></i><i></i><span title="<?php echo esc_attr( $c['install_cmd'] ); ?>">$ <?php echo esc_html( $c['install_cmd'] ); ?></span></div>
