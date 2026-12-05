@@ -120,7 +120,7 @@ function rbp_content( $lang ) {
 				array(
 					'icon'  => 'terminal',
 					'title' => 'Menügeführter Installer',
-					'text'  => 'Die wichtigsten Optionen werden wie bei raspi-config in Deutsch, Englisch, Finnisch, Chinesisch oder Französisch konfiguriert – die erste Sicherung ist in 5 Minuten erstellt. Alle weiteren, z.T. sehr mächtigen Optionen sind in der ' . $lnk( $doc . 'introduction.html', 'Dokumentation' ) . ' beschrieben.',
+					'text'  => 'Die wichtigsten Optionen werden wie bei raspi-config in Deutsch, Englisch, Finnisch, Chinesisch, Französisch, Italienisch oder Spanisch konfiguriert – die erste Sicherung ist in 5 Minuten erstellt. Alle weiteren, z.T. sehr mächtigen Optionen sind in der ' . $lnk( $doc . 'introduction.html', 'Dokumentation' ) . ' beschrieben.',
 				),
 				array(
 					'icon'  => 'layers',
@@ -161,7 +161,7 @@ function rbp_content( $lang ) {
 				array( 'Zurücklehnen', 'raspiBackup sichert ab jetzt automatisch und informiert Dich über jeden Lauf.' ),
 			),
 			'demo_title'       => 'Die Installation in Aktion',
-			'demo_lead'        => 'So einfach wird raspiBackup installiert und konfiguriert. Hinweis: Finnisch, Französisch, Englisch und Chinesisch werden ebenfalls unterstützt.',
+			'demo_lead'        => 'So einfach wird raspiBackup installiert und konfiguriert. Hinweis: Englisch, Finnisch, Französisch, Chinesisch, Italienisch und Spanisch werden ebenfalls unterstützt.',
 			'demo_alt'         => 'Animierte Demo der menügeführten raspiBackup Installation',
 			'demo_yt'          => 'Weitere Videos auf YouTube',
 			'video_consent'    => 'Mit dem Abspielen wird das Video von YouTube geladen. Dabei gelten die Datenschutzbestimmungen von Google.',
@@ -313,7 +313,7 @@ function rbp_content( $lang ) {
 			array(
 				'icon'  => 'terminal',
 				'title' => 'Menu-driven installer',
-				'text'  => 'Install and configure the major options just like raspi-config – in English, German, Finnish, Chinese or French – and create your first backup in 5 minutes. All the more sophisticated options are described in the ' . $lnk( $doc . 'introduction.html', 'documentation' ) . '.',
+				'text'  => 'Install and configure the major options just like raspi-config – in English, German, Finnish, Chinese, French, Italian or Spanish – and create your first backup in 5 minutes. All the more sophisticated options are described in the ' . $lnk( $doc . 'introduction.html', 'documentation' ) . '.',
 			),
 			array(
 				'icon'  => 'layers',
@@ -354,7 +354,7 @@ function rbp_content( $lang ) {
 			array( 'Relax', 'raspiBackup now backs up automatically and reports every run to you.' ),
 		),
 		'demo_title'       => 'See the installation in action',
-		'demo_lead'        => 'This is how easily raspiBackup is installed and configured. Chinese, Finnish, French and German are supported too.',
+		'demo_lead'        => 'This is how easily raspiBackup is installed and configured. Chinese, Finnish, French, German, Italian and Spanish are supported too.',
 		'demo_alt'         => 'Animated demo of the menu-driven raspiBackup installer',
 		'demo_yt'          => 'More videos on YouTube',
 		'video_consent'    => 'Playing the video loads it from YouTube. Google’s privacy policy applies.',
