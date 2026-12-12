@@ -125,7 +125,7 @@ add_action(
 				<div class="rbp-hero__actions">
 					<a class="rbp-btn rbp-btn--primary rbp-btn--lg" href="<?php echo esc_url( $L['install5'] ); ?>"><?php echo esc_html( $h['cta'] ); ?> <?php echo rbp_icon( 'arrow', 18 ); // phpcs:ignore ?></a>
 					<a class="rbp-btn rbp-btn--ghost rbp-btn--lg" href="<?php echo esc_url( $L['github'] ); ?>"<?php echo $ext; // phpcs:ignore ?>><?php echo rbp_icon( 'github', 18 ); // phpcs:ignore ?> <?php echo esc_html( $h['cta2'] ); ?>
-						<?php if ( $stats['stars'] ) : ?><span class="rbp-btn__badge" title="<?php echo esc_attr( $h['stars'] ); ?>"><?php echo rbp_icon( 'star', 14 ); // phpcs:ignore ?> <?php echo esc_html( rbp_short_number( $stats['stars'] ) ); ?></span><?php endif; ?>
+
 					</a>
 				</div>
 				<div class="rbp-cmd">
@@ -155,10 +155,6 @@ add_action(
 							</li>
 						<?php endforeach; ?>
 					</ul>
-				</div>
-				<div class="rbp-toast">
-					<span class="rbp-toast__icon">🙂</span>
-					<span><strong>raspiBackup</strong><?php echo esc_html( $c['toast'] ); ?></span>
 				</div>
 			</div>
 		</div>
@@ -305,6 +301,7 @@ add_action(
 				<h2><?php echo esc_html( $c['compat_title'] ); ?></h2>
 				<p><?php echo esc_html( $c['compat_lead'] ); ?></p>
 			</header>
+			<p class="rbp-hw__note"><?php echo rbp_icon( 'help', 16 ); // phpcs:ignore ?> <span><?php echo str_replace( '--unsupportedEnvironment', '<code>--unsupportedEnvironment</code>', $kses( $c['hardware_note'] ) ); // phpcs:ignore ?></span></p>
 			<ul class="rbp-hw">
 				<?php foreach ( $c['hardware'] as $hw ) : ?>
 					<li class="rbp-hw__item">
@@ -326,7 +323,6 @@ add_action(
 					</div>
 				<?php endforeach; ?>
 			</div>
-			<p class="rbp-hw__note"><?php echo rbp_icon( 'help', 16 ); // phpcs:ignore ?> <span><?php echo str_replace( '--unsupportedEnvironment', '<code>--unsupportedEnvironment</code>', $kses( $c['hardware_note'] ) ); // phpcs:ignore ?></span></p>
 		</div>
 	</section>
 
